@@ -104,9 +104,8 @@ I design and ship **full-stack web applications, AI-powered tools, and mobile co
 
 ---
 
-### GitHub Overview
+### Language Breakdown
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rakshaksurya00-eng&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" alt="Rakshak MK GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshaksurya00-eng&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshaksurya00-eng&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Most Used Languages" height="175" />
 </div>
